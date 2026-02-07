@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Art Portfolio</title>
+    <style>
+        body { margin: 0; font-family: sans-serif; background: #111; color: white; line-height: 1.6; }
+        header { padding: 100px 20px; text-align: center; background: #1a1a1a; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 40px; max-width: 1200px; margin: 0 auto; }
+        .art-card { background: #222; border-radius: 10px; border: 1px solid #333; overflow: hidden; transition: 0.3s; }
+        .art-card:hover { border-color: #4a90e2; transform: translateY(-5px); }
+        .placeholder { height: 250px; background: #333; display: flex; align-items: center; justify-content: center; color: #666; }
+        .art-info { padding: 15px; }
+        #contact { padding: 80px 20px; background: #181818; text-align: center; }
+        form { max-width: 500px; margin: 20px auto; display: flex; flex-direction: column; gap: 10px; }
+        input, textarea { padding: 12px; border-radius: 5px; border: 1px solid #333; background: #222; color: white; }
+        button { padding: 15px; background: #4a90e2; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="color: #4a90e2; font-weight: bold; margin-bottom: 10px;">🟢 COMMISSIONS OPEN</div>
+        <h1 style="font-size: 3rem; margin: 0;">ART PORTFOLIO</h1>
+        <p style="color: #888;">Digital Artist & Concept Designer</p>
+    </header>
+
+    <div class="gallery">
+        <div class="art-card">
+            <div class="placeholder">ARTWORK 1</div>
+            <div class="art-info"><strong>Project Title</strong><br><small>Digital Art</small></div>
+        </div>
+        <div class="art-card">
+            <div class="placeholder">ARTWORK 2</div>
+            <div class="art-info"><strong>Project Title</strong><br><small>Traditional Art</small></div>
+        </div>
+    </div>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Tell me about your commission..."></textarea>
+            <button type="submit">Send Inquiry</button>
+        </form>
+    </section>
+
+</body>
+</html>
